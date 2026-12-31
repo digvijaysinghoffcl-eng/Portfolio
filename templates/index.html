@@ -1,0 +1,1097 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digvijay Singh | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* GLOBAL */
+
+:root {
+    --bg: #101b24;
+    --light: #162630;
+    --card: #1b3039;
+    --teal: #71d6c4;
+    --white: #f1f5f3;
+    --muted: #a6b7b9;
+    --border: rgba(113,214,196,.15);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+section {
+    padding: 100px 10%;
+}
+
+span {
+    color: var(--teal);
+}
+
+/* NAVBAR */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    height: 75px;
+    padding: 0 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(16,27,36,.95);
+    border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(15px);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    font-family: 'Space Grotesk';
+    color: var(--teal);
+}
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar nav a {
+    font-size: 13px;
+    color: var(--muted);
+    transition: .3s;
+}
+
+.navbar nav a:hover {
+    color: var(--teal);
+}
+
+.nav-btn {
+    border: 1px solid var(--teal);
+    padding: 10px 18px;
+    color: var(--teal);
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    padding: 14px 22px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: .3s;
+    cursor: pointer;
+}
+
+.primary {
+    background: var(--teal);
+    color: var(--bg);
+    border: 1px solid var(--teal);
+}
+
+.primary:hover {
+    background: transparent;
+    color: var(--teal);
+}
+
+.secondary {
+    border: 1px solid var(--teal);
+    color: var(--teal);
+}
+
+.secondary:hover {
+    background: var(--teal);
+    color: var(--bg);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background:
+        radial-gradient(circle at 75% 45%, rgba(113,214,196,.09), transparent 35%);
+}
+
+.hero-content {
+    max-width: 600px;
+    animation: fadeUp 1s ease;
+}
+
+.small-heading,
+.section-label {
+    color: var(--teal);
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.hello {
+    margin-top: 35px;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-family: 'Space Grotesk';
+    font-size: clamp(55px, 7vw, 85px);
+    line-height: 1;
+    margin: 15px 0;
+}
+
+.hero h3 {
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 25px;
+}
+
+.hero-description {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 2;
+    margin: 20px 0 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.social-links {
+    display: flex;
+    gap: 22px;
+    margin-top: 30px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.social-links a:hover {
+    color: var(--teal);
+}
+
+/* PROFILE CARD */
+
+.profile-card {
+    width: 290px;
+    flex-shrink: 0;
+    padding: 35px 25px;
+    text-align: center;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 20px 50px rgba(0,0,0,.2);
+    animation: fadeUp 1s ease .2s both;
+}
+
+.profile-image {
+    height: 100px;
+    width: 100px;
+    border: 2px solid var(--teal);
+    border-radius: 50%;
+    background: rgba(113,214,196,.1);
+    display: grid;
+    place-items: center;
+    margin: 0 auto 20px;
+}
+
+.profile-image span {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.profile-card h3 {
+    font-size: 17px;
+}
+
+.profile-card > p {
+    font-size: 11px;
+    color: var(--teal);
+    margin-top: 7px;
+}
+
+.profile-details {
+    text-align: left;
+    margin-top: 25px;
+}
+
+.profile-details div {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 15px 0;
+    font-size: 10px;
+}
+
+.profile-details span {
+    color: var(--muted);
+}
+
+.profile-details strong {
+    text-align: right;
+}
+
+.available {
+    display: inline-block;
+    margin-top: 15px;
+    font-size: 10px;
+}
+
+.available i,
+.online-dot {
+    display: inline-block;
+    height: 7px;
+    width: 7px;
+    border-radius: 50%;
+    background: var(--teal);
+    margin-right: 6px;
+}
+
+/* ABOUT */
+
+.about-section {
+    background: var(--light);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    margin-top: 40px;
+}
+
+.about-grid h2,
+.skills-section h2,
+.projects-section h2 {
+    font-family: 'Space Grotesk';
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.about-grid h3 {
+    font-size: 22px;
+    line-height: 1.5;
+}
+
+.about-description p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 15px;
+}
+
+/* SKILLS */
+
+.skills-section h2,
+.projects-section h2 {
+    margin-top: 25px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.skill-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 28px;
+    transition: .3s;
+}
+
+.skill-card:hover,
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--teal);
+}
+
+.skill-card > span {
+    font-size: 11px;
+}
+
+.skill-card h3 {
+    margin: 20px 0 8px;
+    font-size: 17px;
+}
+
+.skill-card p {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+/* PROJECTS */
+
+.projects-section {
+    background: var(--light);
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 18px;
+    margin-top: 40px;
+}
+
+.project-card {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 25px;
+    transition: .3s;
+}
+
+.project-icon {
+    font-size: 25px;
+    color: var(--teal);
+    margin-bottom: 20px;
+}
+
+.project-number {
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.project-card h3 {
+    font-size: 17px;
+    margin: 15px 0;
+}
+
+.project-card p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+    min-height: 85px;
+}
+
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: 20px 0;
+}
+
+.tech-tags span {
+    background: var(--card);
+    padding: 6px 9px;
+    border-radius: 3px;
+    font-size: 9px;
+}
+
+.project-card > a {
+    color: var(--teal);
+    font-size: 11px;
+}
+
+/* CONTACT */
+
+.contact-section {
+    background: radial-gradient(circle at 80% 30%, rgba(113,214,196,.07), transparent 35%);
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 65px;
+    margin-top: 40px;
+    align-items: start;
+}
+
+.contact-heading h2 {
+    font-family: 'Space Grotesk';
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 25px 0;
+}
+
+.contact-heading p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.contact-form {
+    background: var(--card);
+    padding: 35px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    background: var(--bg);
+    color: var(--white);
+    border: 1px solid var(--border);
+    outline: none;
+    border-radius: 4px;
+    font-size: 12px;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--teal);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #829498;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group select option {
+    background: var(--bg);
+}
+
+.submit-btn {
+    width: 100%;
+}
+
+#formMessage {
+    font-size: 12px;
+    margin-top: 15px;
+    color: var(--teal);
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 35px 10% 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--border);
+}
+
+.footer p,
+.footer > a:last-child {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+/* BOTTOM BAR */
+
+.bottom-bar {
+    position: fixed;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(500px,90%);
+    padding: 12px 17px;
+    background: rgba(27,48,57,.96);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+    backdrop-filter: blur(15px);
+}
+
+.bottom-bar div {
+    font-size: 11px;
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+    section {
+        padding: 85px 6%;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:650px) {
+    .navbar {
+        padding: 0 5%;
+        height: 65px;
+    }
+
+    .navbar nav {
+        gap: 12px;
+    }
+
+    .navbar nav a {
+        font-size: 10px;
+    }
+
+    .nav-btn {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .profile-card {
+        width: 100%;
+        max-width: 350px;
+        margin: 20px auto 0;
+    }
+
+    .about-grid,
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .skills-grid,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-heading h2 {
+        font-size: 38px;
+    }
+
+    .contact-form {
+        padding: 22px;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
+
+/* FULL SCREEN INTRO ANIMATION */
+
+#intro-screen {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    background: #101b24;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    z-index: 9999;
+
+    animation: introDisappear 0.5s ease 1s forwards;
+}
+
+.intro-content {
+    padding: 20px;
+    animation: introText 0.8s ease forwards;
+}
+
+.intro-content p {
+    color: #71d6c4;
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.intro-content h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(35px, 7vw, 75px);
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #f1f5f3;
+}
+
+.intro-content h1 span {
+    color: #71d6c4;
+}
+
+.intro-content h3 {
+    color: #a6b7b9;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-top: 20px;
+    font-weight: 500;
+}
+
+.intro-line {
+    width: 0;
+    height: 2px;
+    background: #71d6c4;
+    margin: 25px auto;
+    animation: lineGrow 0.6s ease 0.2s forwards;
+}
+
+@keyframes introText {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes lineGrow {
+    to {
+        width: 150px;
+    }
+}
+
+@keyframes introDisappear {
+    to {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+    <!-- FULL SCREEN INTRO -->
+<div id="intro-screen">
+
+    <div class="intro-content">
+
+        <p>WELCOME TO MY PORTFOLIO</p>
+
+        <h1>DIGVIJAY <span>SINGH</span></h1>
+
+        <div class="intro-line"></div>
+
+        <h3>PYTHON FULL STACK DEVELOPER</h3>
+
+    </div>
+
+</div>
+
+<!-- NAVIGATION -->
+
+<header class="navbar">
+
+    <a href="#home" class="logo">D.</a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="nav-btn">Let's Talk ↗</a>
+
+</header>
+
+
+<!-- HOME -->
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <div class="small-heading">AVAILABLE FOR OPPORTUNITIES</div>
+
+        <p class="hello">HELLO, I'M</p>
+
+        <h1>Digvijay<br><span>Singh.</span></h1>
+
+        <h3>I'm a <span>Python Full Stack Developer</span></h3>
+
+        <p class="hero-description">
+            I create modern, responsive and user-friendly web applications.
+            I love turning creative ideas into meaningful digital experiences.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn primary">Explore My Work ↗</a>
+            <a href="DIGVIJAY SINGH.pdf" download class="btn primary">Download</a>
+        </div>
+
+        <div class="social-links">
+            <a href="https://github.com/digvijaysinghoffcl-eng" target="_blank">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/digvijay-singh-34a020405/" target="_blank">LinkedIn ↗</a>
+            <a href="#contact">Contact ↗</a>
+        </div>
+
+    </div>
+
+    <div class="profile-card">
+
+        <div class="profile-image">
+            <span>DS</span>
+        </div>
+
+        <h3>Digvijay Singh</h3>
+        <p>Python Full Stack Developer</p>
+
+        <div class="profile-details">
+            <div><span>Based in</span><strong>India</strong></div>
+            <div><span>Specialization</span><strong>Full Stack</strong></div>
+            <div><span>Frontend</span><strong>HTML, CSS, JS</strong></div>
+            <div><span>Backend</span><strong>Python, Django</strong></div>
+        </div>
+
+        <div class="available">
+            <i></i> Open to opportunities
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about" class="about-section">
+
+    <div class="section-label">01 / ABOUT ME</div>
+
+    <div class="about-grid">
+
+        <div>
+            <h2>A little about <span>myself.</span></h2>
+            <h3>Building digital experiences that matter.</h3>
+        </div>
+
+        <div class="about-description">
+
+            <p>
+                Hello! I'm Digvijay Singh, a Python Full Stack Developer
+                passionate about creating modern, responsive and
+                user-friendly web applications.
+            </p>
+
+            <p>
+                I enjoy learning new technologies, solving problems
+                and creating efficient digital solutions.
+            </p>
+
+            <p>
+                I love working with Python, Django and modern web
+                technologies to build meaningful projects.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills" class="skills-section">
+
+    <div class="section-label">02 / MY SKILLS</div>
+
+    <h2>Technologies I <span>work with.</span></h2>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <span>01</span>
+            <h3>HTML5</h3>
+            <p>Semantic structure and modern web pages.</p>
+        </div>
+
+        <div class="skill-card">
+            <span>02</span>
+            <h3>CSS3</h3>
+            <p>Responsive layouts and creative designs.</p>
+        </div>
+
+        <div class="skill-card">
+            <span>03</span>
+            <h3>JavaScript</h3>
+            <p>Interactive and dynamic web experiences.</p>
+        </div>
+
+        <div class="skill-card">
+            <span>04</span>
+            <h3>Python</h3>
+            <p>Backend development and programming.</p>
+        </div>
+
+        <div class="skill-card">
+            <span>05</span>
+            <h3>Django</h3>
+            <p>Full-stack web application development.</p>
+        </div>
+
+        <div class="skill-card">
+            <span>06</span>
+            <h3>MySQL</h3>
+            <p>Database management and data handling.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects" class="projects-section">
+
+    <div class="section-label">03 / MY PROJECTS</div>
+
+    <h2>Some things I've <span>created.</span></h2>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <div class="project-icon">▣</div>
+            <span class="project-number">PROJECT / 01</span>
+            <h3>Event Management System</h3>
+            <p>
+                A modern event management system designed to manage
+                events, bookings, users and event information.
+            </p>
+            <div class="tech-tags">
+                <span>Python</span>
+                <span>Django</span>
+                <span>MySQL</span>
+            </div>
+            <a href="https://github.com/digvijaysinghoffcl-eng/Event-Management-System">View Project ↗</a>
+        </div>
+
+        <div class="project-card">
+            <div class="project-icon">▣</div>
+            <span class="project-number">PROJECT / 02</span>
+            <h3>E-Commerce Website</h3>
+            <p>
+                An e-commerce website featuring product listings,
+                user accounts and a convenient shopping experience.
+            </p>
+            <div class="tech-tags">
+                <span>Python</span>
+                <span>Django</span>
+                <span>HTML</span>
+            </div>
+            <a href="#contact">View Project ↗</a>
+        </div>
+
+        <div class="project-card">
+            <div class="project-icon">◇</div>
+            <span class="project-number">PROJECT / 03</span>
+            <h3>Job Portal</h3>
+            <p>
+                A job portal platform connecting job seekers and
+                recruiters through an intuitive web interface.
+            </p>
+            <div class="tech-tags">
+                <span>Python</span>
+                <span>Django</span>
+                <span>CSS</span>
+            </div>
+            <a href="https://job-portal-1-5gvh.onrender.com">View Project ↗</a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact-section">
+
+    <div class="section-label">04 / GET IN TOUCH</div>
+
+    <div class="contact-container">
+
+        <div class="contact-heading">
+
+            <div class="small-heading">LET'S WORK TOGETHER</div>
+
+            <h2>Have a project<br>in <span>mind?</span></h2>
+
+            <p>
+                Tell me a little about yourself and the opportunity.
+                I'll get back to you as soon as possible.
+            </p>
+
+        </div>
+
+
+        <form class="contact-form" id="contactForm" method="POST">
+
+            {% csrf_token %}
+
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email address" required>
+            </div>
+
+            <div class="form-group">
+                <label for="job_role">Job Role</label>
+                <input type="job_role" id="job_role" name="job_role"
+                       placeholder="Please Enter Job Role" required>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" rows="5"
+                    placeholder="Tell me about your opportunity..."
+                    required></textarea>
+            </div>
+
+            <button type="submit" class="btn primary submit-btn">
+                Send Message ↗
+            </button>
+
+            <p id="formMessage"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <a href="#home" class="logo">D.</a>
+
+    <p>© 2026 Digvijay Singh. All rights reserved.</p>
+
+    <a href="#home">Back to top ↑</a>
+
+</footer>
+
+
+<!-- BOTTOM CONTACT BAR -->
+
+<div class="bottom-bar">
+
+    <div>
+        <span class="online-dot"></span>
+        Have an idea?
+    </div>
+
+    <a href="#contact" class="btn primary">Let's Talk ↗</a>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+    // FULL SCREEN INTRO
+
+window.addEventListener("load", function () {
+
+    setTimeout(function () {
+
+        const intro = document.getElementById("intro-screen");
+
+        intro.style.display = "none";
+
+    }, 1500);
+
+});
+
+{% comment %} document.addEventListener("DOMContentLoaded", function () {
+
+    const contactForm = document.getElementById("contactForm");
+    const formMessage = document.getElementById("formMessage");
+
+    contactForm.addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const jobRole = document.getElementById("job_role").value;
+        const message = document.getElementById("message").value.trim();
+
+        if (!name || !email || !jobRole || !message) {
+            formMessage.textContent = "Please fill all the fields.";
+            return;
+        }
+
+        formMessage.textContent =
+            "Form validated! Connect it to your Django view to save the data."; {% endcomment %}
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
